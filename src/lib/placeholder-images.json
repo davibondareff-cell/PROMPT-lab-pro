@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user-avatar",
+      "description": "Default user avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1509745576766-0683f8864512?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhYnN0cmFjdCUyMHBlcnNvbnxlbnwwfHx8fDE3NzE0MTI3MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract person"
+    },
+    {
+      "id": "cyberpunk-preview",
+      "description": "Cyberpunk warrior example",
+      "imageUrl": "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&q=80&w=1080",
+      "imageHint": "cyberpunk neon"
+    },
+    {
+      "id": "brutalist-preview",
+      "description": "Brutalist architecture example",
+      "imageUrl": "https://images.unsplash.com/photo-1518005020251-582c7897655d?auto=format&fit=crop&q=80&w=1080",
+      "imageHint": "brutalist concrete"
+    }
+  ]
+}
